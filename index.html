@@ -1,1 +1,99 @@
-<h1>Rafael Agondi</h1>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biografia - Rafael Agondi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background: #1a73e8;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      margin-top: 0;
+    }
+    .foto-perfil {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 3px solid #1a73e8;
+    }
+    button {
+      background: #1a73e8;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 20px;
+    }
+    button:hover {
+      background: #0f59c5;
+    }
+    #msg {
+      margin-top: 15px;
+      font-style: italic;
+      opacity: 0;
+      transition: opacity 0.6s;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Rafael Agondi</h1>
+    <p>Professor, Cientista de Dados, Desenvolvedor e Entusiasta de Tecnologia</p>
+  </header>
+
+  <div class="container">
+    <img src="https://via.placeholder.com/150" class="foto-perfil" alt="Foto de perfil" />
+
+    <h2>Sobre mim</h2>
+    <p>
+      Sou Rafael Agondi, profissional com mais de 15 anos de experiência como professor e empreendedor na área da educação, além de atuação como analista de processos e de negócios. Tenho paixão por tecnologia, ciência de dados, automação e soluções que unem IA e produtividade.
+    </p>
+
+    <p>
+      Atualmente, trabalho como Professor Particular e como docente na FAT, lecionando disciplinas relacionadas à tecnologia e intelogência artificial. Minha formação inclui múltiplas graduações e pós-graduações em negócios e em tecnologia, incluindo um MBA em Data Science & Analytics pela USP.
+    </p>
+
+    <h2>Interesses</h2>
+    <ul>
+      <li>Ciência de Dados e Inteligência Artificial</li>
+      <li>Desenvolvimento de soluções open source</li>
+      <li>Gestão de projetos e processos</li>
+      <li>Educação e criação de cursos</li>
+      <li>Linux, automação e ferramentas de produtividade</li>
+    </ul>
+
+    <button onclick="mostrarMensagem()">Clique para uma mensagem :)</button>
+    <p id="msg">Obrigado por visitar minha página! 🚀</p>
+  </div>
+
+  <script>
+    function mostrarMensagem() {
+      const msg = document.getElementById("msg");
+      msg.style.opacity = msg.style.opacity === "1" ? "0" : "1";
+    }
+  </script>
+</body>
+</html>
